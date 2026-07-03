@@ -3,9 +3,9 @@
 A minimal, fully working Retrieval-Augmented Generation (RAG) app:
 
 - **Backend**: Node/Express. Chunks pasted text, embeds each chunk with Gemini's
-  `text-embedding-004` model, stores vectors in memory, and answers questions by
+  `gemini-embedding-001` model, stores vectors in memory, and answers questions by
   retrieving the most similar chunks (cosine similarity) and feeding them to
-  `gemini-1.5-flash` as grounding context.
+  `gemini-3.1-flash-lite` as grounding context.
 - **Frontend**: React (Vite). Lets you add text to the knowledge base and ask
   questions, showing the retrieved chunks and their similarity scores alongside
   the generated answer.
